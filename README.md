@@ -5,7 +5,7 @@
 ### outposts
 
 [☕ cafe](https://daeryeok.cafe/) ·
-[☁️ loftlit](https://loftl.it/)
+[☁️ binmuri](https://binmuri.com/)
 
 ### horizons
 
