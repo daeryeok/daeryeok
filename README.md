@@ -1,47 +1,47 @@
-<img src="dog-badge.webp" width="168" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok">
+<img src="daeryeok.webp" width="168" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok, wearing night-vision goggles">
 
 **[Daeryeok](https://daeryeok.space/)** · vancouver, canada
 
 ### outposts
 
 [☕ cafe](https://daeryeok.cafe/) ·
-[☁️ binmuri](https://binmuri.com/)
+[☁️ binmuri](https://binmuri.com/) ·
+[🔮 zero system](https://zero.tf/)
 
-### horizons
-
-[🌊 blacksalt](https://blacksa.lt/) ·
-[✈️ airwaves](https://ad.sb/) ·
-[🧬 theoretically works](https://theoretically.works/)
+[🏡 dairyoak](https://dairyoak.com/) ·
+[🥔 poppali](https://poppali.com/) ·
+[🦫 chompee](https://chomp.ee/) ·
+[🦝 chunkee](https://chunk.ee/)
 
 ## Operating Rules
 
-1. **Give each project one accountable human owner.** Keep authority over architecture, method, schedule, and release in the same hands as responsibility.
+1. Each project must have one accountable human owner with practically complete control of its architecture, method, schedule, and release.
 
-2. **Keep working groups small and capable.** Give human collaborators and software agents explicit roles, boundaries, and decision rights.
+2. Use a small number of good people and software agents. Their roles, boundaries, and authority must be explicit.
 
-3. **Restrict access to unfinished or sensitive work.** Share by need, protect deep work, and grant every person, agent, and service the minimum practical access.
+3. Access to unfinished or sensitive work must be restricted in an almost vicious manner. Share by need, and grant every person, agent, and service the minimum practical access.
 
-4. **Define the work before building it.** Agree on requirements, success criteria, interfaces, constraints, and decision rights first. Ambiguity discovered early is inexpensive; ambiguity institutionalized is not.
+4. The specifications applying to the work must be agreed to well in advance of building it: outcomes, interfaces, constraints, and blast radius. State clearly which requirements will not knowingly be complied with, and the reasons, so that agents and collaborators do not invent boilerplate. Ambiguity is cheapest to settle before anything has been built on it.
 
-5. **Keep systems simple, modular, inspectable, and reversible.** Admit complexity only while it keeps justifying its operational cost to the owner.
+5. Systems must be very simple, modular, and inspectable, with great flexibility for making changes and for reversing them. Complexity is admitted only while it keeps justifying its cost to the owner.
 
-6. **Keep reporting lean and documentation thorough.** Record assumptions, decisions, tests, failures, interfaces, and reasons for change—not status theater.
+6. There must be a minimum number of reports required, but important work must be recorded thoroughly. Record assumptions, decisions, failures, interfaces, and reasons for change directly in commits, schemas, tests, and repo context, not in prose reports.
 
-7. **Review time, cost, risk, and technical debt using current evidence.** Avoid stale assumptions, hidden commitments, and surprise overruns.
+7. There must be a regular audit of time, cost, risk, and technical debt against live evidence, covering not only what has been spent and committed but also what it will take to finish. Cut fast, and kill stale assumptions, hidden commitments, and dragging abstractions before they compound into surprise overruns.
 
-8. **Choose tools, vendors, automation, and collaborators for competence, fit, and incentives.** Institutional habit is not a technical requirement.
+8. Tools, vendors, automation, and collaborators must be chosen for competence, fit, and incentives. Institutional habit is not a technical requirement.
 
-9. **Build quality in at the source.** Reject invalid inputs early, verify critical dependencies, and never pay twice for the same defect.
+9. Quality must be built in at the source. Push inspection back to where the work is done. Reject invalid inputs early, verify critical dependencies, and never pay twice for the same defect.
 
-10. **Test prototypes early under real conditions.** A team that cannot test what it builds will eventually lose the ability to design it well.
+10. The work can and must be tested in the initial stages, under live conditions. Put it against real traffic and real constraints immediately. Those who insulate their code from reality rapidly lose their competency to design it.
 
-11. **Make the work reproducible.** Document reasoning, constraints, interfaces, validation results, and known limits so another competent maintainer—or a well-scoped agent—can continue it.
+11. The work must be reproducible cold. Keep environments, constraints, validation results, and known limits explicit in the repository, so that a well-scoped agent or another competent maintainer can continue it without tribal lore.
 
-12. **Use direct communication and explicit handoffs.** Trust between people and clear interfaces for automation prevent more failure than unnecessary process layers.
+12. There must be mutual trust between the rare human peers and adversarial verification across agents, with direct communication, hard contracts, and explicit handoffs. This cuts down misunderstanding and process to an absolute minimum.
 
-13. **Release publicly only after verification.** Scope claims to evidence, state limitations plainly, and own finished work without unnecessarily exposing private process.
+13. Deploy to verify, but announce the work and open access to it only after proof. Scope public claims to live evidence, state limitations plainly, and own the finished work. Access by outsiders to the private process must be strictly controlled.
 
-14. **Measure performance by impact, reliability, judgment, and learning speed—not team size, title, meeting count, or visibility.**
+14. Because only a few people will be used, performance must be measured by results, reliability, judgment, and learning speed, not by the number of people or agents supervised.
 
 This is Daeryeok’s operating standard, loosely adapted from Clarence “Kelly” Johnson’s
 [14 Rules and Practices](https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/photo/skunkworks/kellys-14-rules.pdf)
