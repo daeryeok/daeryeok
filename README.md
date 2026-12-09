@@ -1,17 +1,18 @@
-<img src="daeryeok.webp" width="168" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok, wearing night-vision goggles">
+<img src="daeryeok.webp" width="148" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok, wearing night-vision goggles">
 
-**[Daeryeok](https://daeryeok.space/)** · vancouver, canada
+**[Daeryeok](https://daeryeok.space/)**<br>
+vancouver, canada
 
 ### outposts
 
-[☕ cafe](https://daeryeok.cafe/) ·
-[☁️ binmuri](https://binmuri.com/) ·
-[🔮 zero system](https://zero.tf/)
+[☕&nbsp;cafe](https://daeryeok.cafe/)<br>
+[☁️&nbsp;binmuri](https://binmuri.com/)<br>
+[🔮&nbsp;zero&nbsp;system](https://zero.tf/)
 
-[🏡 dairyoak](https://dairyoak.com/) ·
-[🥔 poppali](https://poppali.com/) ·
-[🦫 chompee](https://chomp.ee/) ·
-[🦝 chunkee](https://chunk.ee/)
+[🏡&nbsp;dairyoak](https://dairyoak.com/)<br>
+[🥔&nbsp;poppali](https://poppali.com/)<br>
+[🦫&nbsp;chompee](https://chomp.ee/)<br>
+[🦝&nbsp;chunkee](https://chunk.ee/)
 
 ## Operating Rules
 
@@ -33,7 +34,7 @@
 
 9. Quality must be built in at the source. Push inspection back to where the work is done. Reject invalid inputs early, verify critical dependencies, and never pay twice for the same defect.
 
-10. The work can and must be tested in the initial stages, under live conditions. Put it against real traffic and real constraints immediately. Those who insulate their code from reality rapidly lose their competency to design it.
+10. The work can and must be tested in the initial stages, under live conditions. Put it against production traffic and production constraints immediately. Those who insulate their code from reality rapidly lose their competency to design it.
 
 11. The work must be reproducible cold. Keep environments, constraints, validation results, and known limits explicit in the repository, so that a well-scoped agent or another competent maintainer can continue it without tribal lore.
 
