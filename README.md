@@ -5,14 +5,14 @@ vancouver, canada
 
 ### outposts
 
-[☕&nbsp;cafe](https://daeryeok.cafe/)<br>
-[☁️&nbsp;binmuri](https://binmuri.com/)<br>
-[🔮&nbsp;zero&nbsp;system](https://zero.tf/)
+☕&nbsp;[cafe](https://daeryeok.cafe/)<br>
+☁️&nbsp;[binmuri](https://binmuri.com/)<br>
+🔮&nbsp;[zero&nbsp;system](https://zero.tf/)
 
-[🏡&nbsp;dairyoak](https://dairyoak.com/)<br>
-[🥔&nbsp;poppali](https://poppali.com/)<br>
-[🦫&nbsp;chompee](https://chomp.ee/)<br>
-[🦝&nbsp;chunkee](https://chunk.ee/)
+🏡&nbsp;[dairyoak](https://dairyoak.com/)<br>
+🥔&nbsp;[poppali](https://poppali.com/)<br>
+🦫&nbsp;[chompee](https://chomp.ee/)<br>
+🦝&nbsp;[chunkee](https://chunk.ee/)
 
 ## Operating Rules
 
