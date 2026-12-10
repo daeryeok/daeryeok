@@ -1,5 +1,4 @@
-<img src="daeryeok.webp" width="148" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok, wearing night-vision goggles">
-
+<img src="daeryeok.webp" width="450" align="right" alt="Illustrated shepherd-pup avatar for Daeryeok, wearing night-vision goggles">&nbsp;<br>
 **[Daeryeok](https://daeryeok.space/)**<br>
 vancouver, canada
 
@@ -12,7 +11,7 @@ vancouver, canada
 🏡&nbsp;[dairyoak](https://dairyoak.com/)<br>
 🥔&nbsp;[poppali](https://poppali.com/)<br>
 🦫&nbsp;[chompee](https://chomp.ee/)<br>
-🦝&nbsp;[chunkee](https://chunk.ee/)
+🦝&nbsp;[chunkee](https://chunk.ee/)<br clear="right">
 
 ## Operating Rules
 
