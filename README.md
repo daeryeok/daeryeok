@@ -6,7 +6,8 @@ vancouver, canada
 
 ☕&nbsp;[cafe](https://daeryeok.cafe/)<br>
 ☁️&nbsp;[binmuri](https://binmuri.com/)<br>
-🔮&nbsp;[zero&nbsp;system](https://zero.tf/)
+🔮&nbsp;[zero&nbsp;system](https://zero.tf/)<br>
+📐&nbsp;[theoretically works](https://theoretically.works/)
 
 🏡&nbsp;[dairyoak](https://dairyoak.com/)<br>
 🥔&nbsp;[poppali](https://poppali.com/)<br>
